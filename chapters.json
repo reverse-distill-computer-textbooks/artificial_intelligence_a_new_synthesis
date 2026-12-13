@@ -1,0 +1,132 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Reading intelligence as a design problem",
+    "part": "Introduction"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. Constructing an immediate mapping from senses to actions",
+    "part": "I. Reactive machines"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Learning parameters for threshold decisions and multilayer networks",
+    "part": "I. Reactive machines"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Searching among executable behaviors",
+    "part": "I. Reactive machines"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Giving an agent a memory of what happened",
+    "part": "I. Reactive machines"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Turning image measurements into scene hypotheses",
+    "part": "I. Reactive machines"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7. Representing choices before acting",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8. Search without a goal-distance estimate",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9. Using estimates to focus graph search",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10. Planning only as far as useful",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11. Searching over complete candidates and partial commitments",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12. Deciding against an opponent in a toy game",
+    "part": "II. State-space search"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13. Reasoning about Boolean descriptions",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14. Derive contradictions with clauses",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15. State rules about objects and relationships",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16. Search for first-order refutations",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17. Build systems around revisable knowledge",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18. Represent everyday knowledge without making it brittle",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19. Inference when observations are uncertain",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20. Learning a probability model and choosing actions",
+    "part": "III. Knowledge and inference"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21. Modeling action histories in logic",
+    "part": "IV. Planning with logic"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22. Building, ordering, and reusing plans",
+    "part": "IV. Planning with logic"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23. Reasoning about other agents",
+    "part": "V. Communication and integration"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24. Communication as coordinated action",
+    "part": "V. Communication and integration"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25. Organizing perception, plans, and action",
+    "part": "V. Communication and integration"
+  }
+]
